@@ -1,4 +1,4 @@
-# 🚀 Kubernetes Internals - Jwala's Learning Journey
+# 🚀 Kubernetes Internals
 
 Learn Kubernetes from **Ground Up** with **simple explanations**, **hands-on labs**, **real-world projects**, and **clear examples**.  
 Perfect for anyone who wants to truly **understand how Kubernetes works**.
@@ -190,9 +190,8 @@ This is a personal learning repository. Feel free to:
 
 ## 👤 About This Repository
 
-**Created by:** Jwala  
 **Purpose:** Personal learning journey through Kubernetes  
 **Status:** 📚 Actively Learning & Updating  
 **Last Updated:** 2026-07-26
 
-**"The best way to learn Kubernetes is to understand it, not memorize it."** - Jwala
+**"The best way to learn Kubernetes is to understand it, not memorize it."** 
