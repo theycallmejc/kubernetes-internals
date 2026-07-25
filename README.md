@@ -88,15 +88,15 @@ kubernetes-internals/
 ├── Day-01-Introduction-to-Kubernetes/     # Start here!
 ├── Day-2-Kubernetes-Architecture/
 ├── Day-03-Kubernetes-Cluster-Setup/
-├── Day-04-Kind-Demo/
-├── Day-05_YAML-in-2-Minutes/
+├── Day-04-Kind/
+├── Day-05-YAML/
 ├── Day-06-Pods-Deployments-ReplicaSets/
-├── day7_kubernetes_zero_to_hero_Services/
-├── day8_Namspaces-lables-selector-configmap-secret/
-├── day-9-CNI Networking.../
-├── day10-project-3-Tier/
-├── day11-k8s-zero-to-hero/
-└── day12-prometheus-grafana/
+├── Day-07-kubernetes_zero_to_hero_Services/
+├── Day-8-Namspaces-lables-selector-configmap-secret/
+├── Day-9-CNI Networking/
+├── Day-10-project/
+├── Day-11-k8s-zero-to-hero/
+└── Day-12-prometheus-grafana/
 ```
 
 ---
